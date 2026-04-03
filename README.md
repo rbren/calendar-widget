@@ -1,5 +1,7 @@
 # @calendar-widget/core
 
+hello world
+
 [![CI](https://github.com/rbren/calendar-widget/actions/workflows/ci.yml/badge.svg)](https://github.com/rbren/calendar-widget/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/@calendar-widget/core)](https://www.npmjs.com/package/@calendar-widget/core)
 [![license](https://img.shields.io/npm/l/@calendar-widget/core)](./LICENSE)
